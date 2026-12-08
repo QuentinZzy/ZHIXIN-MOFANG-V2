@@ -1,0 +1,9 @@
+window,mode,sample,signal_date,exit_date,late_start,late_end,matched_n,avoided_loss_med_pct,avoided_loss_p10_pct,avoided_loss_p90_pct,early_exit_better_pct,early_exit_gain_med_pct,late_exit_gain_med_pct
+W1,ALL,exit_pair,11-09,11-10,11-16,11-16,29,0.37652,0.04918,0.74738,100.00000,,
+W1,ALL,entry_and_exits,11-09,11-10,11-16,11-16,11,0.47406,0.18383,0.80488,100.00000,0.02665,-0.44618
+W1,TKN_GVN,exit_pair,11-09,11-10,11-16,11-16,8,0.48464,0.27277,0.68359,100.00000,,
+W1,TKN_GVN,entry_and_exits,11-09,11-10,11-16,11-16,4,0.46399,0.22321,0.74728,100.00000,0.02516,-0.43491
+W2,ALL,exit_pair,11-23,11-24,11-26,11-27,63,0.20663,0.00356,0.75580,90.47619,,
+W2,ALL,entry_and_exits,11-23,11-24,11-26,11-27,8,0.58646,0.30778,0.92537,100.00000,0.02114,-0.62729
+W2,TKN_GVN,exit_pair,11-23,11-24,11-26,11-27,16,0.42104,0.08024,1.17031,100.00000,,
+W2,TKN_GVN,entry_and_exits,11-23,11-24,11-26,11-27,2,0.63535,0.46818,0.80251,100.00000,0.01184,-0.62350
