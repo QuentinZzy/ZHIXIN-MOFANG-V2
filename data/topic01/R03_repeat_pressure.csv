@@ -1,0 +1,4 @@
+first,second,matched_n,spearman,first_ge10_n,both_ge10_n,conditional_ge10,other_ge10
+W1,W2,9,0.6219,2,2,1.0000,0.5714
+W1,W3,16,0.4239,8,6,0.7500,0.5000
+W2,W3,9,0.4184,8,5,0.6250,0.0000
