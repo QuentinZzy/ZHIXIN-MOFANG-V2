@@ -1,0 +1,22 @@
+# 默认忽略专题目录内新增文件。公开评审通过后再更新白名单。
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/requirements.txt
+!/run_topic2_research.py
+!/02_data/
+/02_data/*
+!/02_data/README.md
+!/03_code/
+/03_code/*
+!/03_code/zxmf_liquidity_experiment.py
+!/03_code/zxmf_topic2_round2.py
+!/03_code/zxmf_topic2_round3.py
+!/03_code/zxmf_topic2_round4.py
+!/03_code/l17.py
+!/03_code/l18.py
+!/03_code/mechanisms.py
+!/tests/
+/tests/*
+!/tests/test_synthetic.py
