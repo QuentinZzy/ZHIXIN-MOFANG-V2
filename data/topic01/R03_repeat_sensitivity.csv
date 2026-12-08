@@ -1,0 +1,4 @@
+definition,first,second,matched_n,spearman
+broad,W1,W2,41,-0.1898
+broad,W1,W3,48,0.2118
+broad,W2,W3,61,0.2521
