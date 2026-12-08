@@ -9,7 +9,7 @@
 ```powershell
 py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe run_topic2_research.py --data-dir "D:\授权数据\专题二冻结快照"
+.\.venv\Scripts\python.exe run_topic2_research.py --data-dir "<授权快照目录>"
 ```
 
 七步依次生成基础流动性、同类匹配、辅助识别、个券画像、L17 低损失变现、L18 时间损失和 L19–L24 机制实验产物。每次运行创建独立的 `04_results/rerun_*/`，可用 `--output-dir` 指定本地输出位置。运行目录包含输入 CSV 的临时工作副本、派生结果及日志，应保存在受控位置。
@@ -22,7 +22,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-测试临时生成虚构成交记录，运行第一、二步并检查产物。测试其余研究脚本的可编译性。完整七步的结果一致性应使用授权冻结快照验收。
+测试临时生成虚构成交记录，验证第一至第六步及预期产物。第七步测试固定样本断言对合成数据的拒绝行为。机制指标和完整七步的结果一致性使用授权冻结快照验收。
 
 ## 协作约定
 
