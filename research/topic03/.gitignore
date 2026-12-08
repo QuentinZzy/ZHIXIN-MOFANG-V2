@@ -1,0 +1,14 @@
+*.csv
+!input_manifest.csv
+*.pkl
+*.parquet
+*.xlsx
+*.docx
+*.pdf
+*.zip
+__pycache__/
+.venv/
+.env*
+inputs/
+outputs/
+results/
