@@ -1,0 +1,11 @@
+state,age_bucket,n,seen,hit
+no_prior_valid,unknown,109098,4654,2043
+latest_good,1,1484,156,127
+only_bad,1,1521,206,16
+latest_good,2-3,2210,182,147
+only_bad,2-3,2065,182,34
+good_then_bad,1,48,11,2
+good_then_bad,2-3,74,8,4
+latest_good,4+,2057,132,116
+only_bad,4+,1287,76,25
+good_then_bad,4+,39,6,5

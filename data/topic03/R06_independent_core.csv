@@ -1,0 +1,4 @@
+event,pool,wait5,first2,good_n,good_seen,good_hit,bad_n,bad_seen,bad_hit,wait_good_n,wait_good_seen1,wait_good_hit1,wait_good_seen2,wait_good_hit2,wait_good_seen3,wait_good_hit3,wait_good_seen5,wait_good_hit5,wait_bad_n,wait_bad_seen1,wait_bad_hit1,wait_bad_seen2,wait_bad_hit2,wait_bad_seen3,wait_bad_hit3,wait_bad_seen5,wait_bad_hit5
+1,5192,381,199,274,28,24,142,16,4,269,21,16,28,24,38,34,49,45,142,10,3,16,4,21,7,29,13
+2,6315,352,224,281,36,23,221,28,2,279,22,16,36,23,41,27,56,40,221,12,0,28,2,36,3,47,4
+3,6705,353,189,240,34,25,222,30,2,237,17,15,34,25,43,30,52,40,222,18,1,30,2,38,3,46,6
