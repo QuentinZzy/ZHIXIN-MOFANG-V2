@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+private/
+results/
+output/
+*.zip
+*.pdf
+*.log
+*.csv
+!templates/daily_recovery_observation_template.csv
+configs/*.json
+!configs/*.example.json
