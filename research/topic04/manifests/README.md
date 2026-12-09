@@ -1,0 +1,1 @@
+真实输入及结果哈希、案例配置和冻结数量均留在授权目录。`--private-dir` 下应有 `manifests/input_manifest.csv`（date,rows,sha256），`manifests/expected_results.csv`（stage,file,sha256），`configs/v05.json`、`v07.json`、`closeout.json`、`validation.json`。本公开目录不存真实文件指纹、内部路径或研究对象标识。
