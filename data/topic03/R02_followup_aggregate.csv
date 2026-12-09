@@ -1,0 +1,13 @@
+horizon,budget,cohort,n,later_any,later_good,later_bad,both,good_with_y_improve,bad_with_y_worsen
+5,10,first_favorable,538,63,46,18,1,10,18
+5,10,first_unfavorable,842,109,4,105,0,4,62
+5,20,first_favorable,795,98,72,27,1,17,27
+5,20,first_unfavorable,585,74,8,66,0,8,36
+5,50,first_favorable,1126,135,124,13,2,34,13
+5,50,first_unfavorable,254,37,11,26,0,10,16
+8,10,first_favorable,810,82,63,20,1,20,20
+8,10,first_unfavorable,1648,210,14,196,0,14,77
+8,20,first_favorable,1214,129,101,29,1,35,29
+8,20,first_unfavorable,1244,163,15,148,0,15,48
+8,50,first_favorable,1840,205,193,14,2,79,14
+8,50,first_unfavorable,618,87,19,69,1,18,24
