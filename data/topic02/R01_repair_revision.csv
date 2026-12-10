@@ -1,0 +1,5 @@
+duration,n,paired,initial_loss_n,end_at_or_above_baseline,true_recovered
+<=1,480,19,19,2,2
+1-3,994,35,35,1,1
+3-5,561,11,11,0,0
+>5,177,6,6,0,0

@@ -1,0 +1,7 @@
+mode,event,n,stress_days,post_days,ctrl_seen,stress_seen,post_seen,stress_missing,missing_then_post,ctrl_seen_stress_missing,ctrl_seen_missing_then_post
+legacy_city,E1,302,2,5,48,38,78,264,69,41,14
+legacy_city,E2,452,3,5,76,64,121,388,97,63,25
+legacy_city,E3,567,3,5,129,87,229,480,184,103,36
+strict_all,E1,533,2,5,66,87,150,446,115,51,16
+strict_all,E2,798,3,5,140,161,232,637,169,94,33
+strict_all,E3,983,3,5,234,185,374,798,290,166,70

@@ -1,0 +1,10 @@
+profile,unique_candidates,unique_hits,hit_once,hit_twice,hit_thrice,top_province_hit_share,top3_province_hit_share
+all,9272,558,510,42,6,0.181373,0.370915
+short_fresh_active,775,82,79,3,0,0.152941,0.376471
+short_fresh_active_MTN,343,51,48,3,0,0.203704,0.444444
+short_fresh_active_MTN_AAA,220,35,32,3,0,0.289474,0.578947
+1to2_fresh_active,613,56,54,2,0,0.137931,0.379310
+1to2_fresh_active_MTN,379,39,37,2,0,0.146341,0.341463
+1to2_fresh_active_MTN_AAA,220,25,23,2,0,0.148148,0.370370
+short_fresh_active_nonMTN,432,31,31,0,0,0.161290,0.419355
+short_fresh_active_IB_nonMTN,228,15,15,0,0,0.266667,0.533333
