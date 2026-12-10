@@ -1,0 +1,4 @@
+threshold,new,first_seen,prior_before_repair,prior_in_repair,prior_repair_adjacent,prior_repair_delta_ge10,prior_repair_delta_ge20
+10,921,772,147,2,1,1,1
+20,746,602,142,2,2,1,1
+50,286,221,65,0,0,0,0
