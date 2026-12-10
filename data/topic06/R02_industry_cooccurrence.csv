@@ -1,0 +1,7 @@
+spec,phase,eligible_days,co10_two_each,co20_two_each,co20_one_each
+broad,early,12,4,1,4
+broad,shock,5,4,4,4
+broad,repair,13,11,9,11
+strict,early,9,2,0,1
+strict,shock,5,2,1,3
+strict,repair,10,9,6,8
