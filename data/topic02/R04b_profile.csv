@@ -1,0 +1,61 @@
+cohort,dimension,group,n,first_valid2,first2_20,wait5_20
+all,duration,"(0.0, 0.25]",1183,64,64,114
+all,duration,"(0.25, 0.5]",1298,79,78,146
+all,duration,"(0.5, 1.0]",2271,161,148,276
+all,duration,"(1.0, 2.0]",3854,230,189,308
+all,duration,"(2.0, 3.0]",4476,205,94,156
+all,duration,"(3.0, 5.0]",4060,135,27,57
+all,duration,"(5.0, inf]",1070,74,12,29
+all,daybin,"(0.0, 1.0]",11631,454,295,540
+all,daybin,"(1.0, 3.0]",5636,367,240,431
+all,daybin,"(3.0, inf]",945,127,77,115
+all,agebin,"(0, 2]",2567,244,158,238
+all,agebin,"(2, 5]",4155,219,136,235
+all,agebin,"(5, 10]",4846,279,187,349
+all,agebin,"(10, 20]",6644,206,131,264
+all,brokerbin,1,12307,497,322,601
+all,brokerbin,2+,5905,451,290,485
+short_recent,rating,AA,238,11,9,16
+short_recent,rating,AA+,564,37,36,61
+short_recent,rating,AAA,944,87,86,160
+short_recent,market,上海,489,23,21,58
+short_recent,market,深圳,41,2,2,4
+short_recent,market,银行间,1223,110,108,175
+short_recent,type,中期票据,708,82,80,124
+short_recent,type,企业债,122,4,4,14
+short_recent,type,公募公司债,167,12,12,34
+short_recent,type,定向工具,120,5,5,9
+short_recent,type,短期融资券,99,10,10,18
+short_recent,type,私募公司债,291,9,7,16
+short_recent,type,超短期融资券,238,13,13,22
+short_recent,daybin,"(0.0, 1.0]",834,49,46,80
+short_recent,daybin,"(1.0, 3.0]",760,61,60,120
+short_recent,daybin,"(3.0, inf]",159,25,25,37
+city_short_recent,province,天津,59,11,11,15
+city_short_recent,province,安徽省,49,0,0,2
+city_short_recent,province,山东省,54,5,4,10
+city_short_recent,province,江苏省,216,11,11,22
+city_short_recent,province,江西省,71,12,12,16
+city_short_recent,province,河南省,61,4,4,8
+city_short_recent,province,浙江省,68,1,1,3
+city_short_recent,province,湖北省,47,6,6,7
+city_short_recent,province,湖南省,61,4,3,5
+city_short_recent,province,重庆,48,1,1,3
+candidate,event,all_1,5192,296,199,381
+candidate,event,all_2,6315,347,224,352
+candidate,event,all_3,6705,305,189,353
+candidate,event,short_recent_1,444,39,37,62
+candidate,event,short_recent_2,589,44,44,77
+candidate,event,short_recent_3,720,52,50,98
+candidate,event,short_recent_active_1,200,20,19,36
+candidate,event,short_recent_active_2,307,35,35,59
+candidate,event,short_recent_active_3,412,31,31,62
+candidate,event,short_recent_active_AAA_1,118,12,12,22
+candidate,event,short_recent_active_AAA_2,198,28,28,45
+candidate,event,short_recent_active_AAA_3,248,19,19,45
+candidate,event,short_recent_active_MTN_1,80,14,13,21
+candidate,event,short_recent_active_MTN_2,148,25,25,35
+candidate,event,short_recent_active_MTN_3,187,16,16,30
+candidate,event,short_recent_active_MTN_AAA_1,57,9,9,15
+candidate,event,short_recent_active_MTN_AAA_2,102,18,18,25
+candidate,event,short_recent_active_MTN_AAA_3,114,11,11,22
