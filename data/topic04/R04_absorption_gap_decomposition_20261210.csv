@@ -1,0 +1,11 @@
+wave,group,pool,comparable,positive,median_gain
+W1,trade_led,16,2,2,40.237081
+W1,valuation_led,13,8,8,9.247575
+W1,mixed_or_no_closure,1,0,0,
+W1,unknown,136,0,0,
+W2,trade_led,1,0,0,
+W2,valuation_led,8,3,2,3.383800
+W2,unknown,70,0,0,
+W3,trade_led,5,0,0,
+W3,valuation_led,28,11,10,20.782650
+W3,unknown,127,0,0,
