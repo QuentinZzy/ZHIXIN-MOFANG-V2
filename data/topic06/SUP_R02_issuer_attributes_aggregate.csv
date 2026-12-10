@@ -1,0 +1,8 @@
+dimension,group,pool_issuer_wave,pool_multi,joint_issuer_wave,affected_days,allhit_days,issuer_equal_allhit,two_visible_affected,two_visible_allhit,two_visible_issuer_equal
+importance,core,938,420,72,108,56,0.548268,76,48,0.613889
+importance,important,478,146,17,16,11,0.625,13,10,0.722222
+importance,other_or_unknown,124,35,3,3,1,,,,
+level,provincial,21,15,10,23,5,0.118182,7,4,0.375
+level,prefecture,580,291,57,75,44,0.588596,61,38,0.636905
+level,county,762,217,13,12,9,0.740741,9,7,0.777778
+level,other,177,78,12,17,10,,,,

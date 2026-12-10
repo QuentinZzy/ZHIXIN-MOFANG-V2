@@ -1,0 +1,5 @@
+spec,min_each,eligible_anchors,both_supported,issuers
+broad,1,542,6,5
+broad,2,542,0,0
+strict,1,539,0,0
+strict,2,539,0,0
