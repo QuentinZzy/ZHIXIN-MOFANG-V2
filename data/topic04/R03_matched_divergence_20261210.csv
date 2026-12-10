@@ -1,0 +1,7 @@
+mode,wave,events,pairs,both,one,neither,diverge_half,diverge_sign,same_obs_age,median_initial_gap,median_gain_gap,median_residual_gap
+strict,W1,166,15,3,10,2,2,0,1,5.417375,9.745050,15.407700
+strict,W2,79,6,2,2,2,2,0,0,3.569237,2.849300,6.418537
+strict,W3,160,12,1,6,5,0,0,0,2.360750,11.467950,13.828700
+broader,W1,166,41,7,22,12,5,1,2,4.866400,7.661400,10.469337
+broader,W2,79,16,3,9,4,3,0,0,2.954000,5.579300,8.959650
+broader,W3,160,32,7,13,12,3,0,0,2.360750,9.639325,12.655500
