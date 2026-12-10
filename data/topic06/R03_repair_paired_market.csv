@@ -1,0 +1,5 @@
+wave,paired_bond_days,improved,worse_ge10,worse_ge20
+W1,63,52,1,1
+W2,89,54,2,1
+W3,199,153,3,2
+ALL,351,259,6,4
