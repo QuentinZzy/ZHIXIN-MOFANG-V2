@@ -1,0 +1,4 @@
+phase,issuer_days,issuers,affected_issuer_days,all_visible_hit,mixed_visible,issuer_equal_allhit_share
+stress,18,15,16,12,4,0.761905
+repair,135,64,111,56,55,0.528026
+combined,153,69,127,68,59,0.562006
