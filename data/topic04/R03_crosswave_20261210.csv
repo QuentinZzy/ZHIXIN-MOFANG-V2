@@ -1,0 +1,13 @@
+prior,later,group,fixed_pool,joint_seen,n,later_worse,later_worse_ge10,later_below_prior_shock,median_later_change
+W1,W2,all,2295,9,9,9,6,9,26.992500
+W1,W2,earlier_repaired,2295,9,7,7,5,7,26.992500
+W1,W2,earlier_not_repaired,2295,9,2,2,1,2,23.081300
+W1,W2,earlier_half_repaired,2295,9,2,2,2,2,44.274550
+W1,W3,all,2295,16,16,16,12,15,46.285400
+W1,W3,earlier_repaired,2295,16,14,14,10,13,46.285400
+W1,W3,earlier_not_repaired,2295,16,2,2,2,2,64.885300
+W1,W3,earlier_half_repaired,2295,16,7,7,7,7,112.789800
+W2,W3,all,2295,9,9,9,6,6,20.385550
+W2,W3,earlier_repaired,2295,9,8,8,5,5,15.871975
+W2,W3,earlier_not_repaired,2295,9,1,1,1,1,37.750400
+W2,W3,earlier_half_repaired,2295,9,0,0,0,0,
