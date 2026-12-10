@@ -1,0 +1,2 @@
+spec,observations,issuers,same_median_price_bp,external_median_price_bp,issuer_equal_same,issuer_equal_external,exclude_largest_n,exclude_largest_same,exclude_largest_external
+both_broad,34,11,9.1634,15.881712,8.9791,19.209712,23,9.3477,14.012725
